@@ -67,7 +67,9 @@ def style_base_layout():
 
             h3, h4, p {
                 font-family: 'Outfit', sans-serif;
+                color: black;
             }
+
 
             button{
                 border-radius: 1.5rem !important;
