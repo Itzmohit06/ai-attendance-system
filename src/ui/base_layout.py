@@ -40,11 +40,11 @@ def style_base_layout():
         @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&family=Outfit:wght@100..900&display=swap');
 
-        /* Hide Top Bar of streamlit */
+        # /* Hide Top Bar of streamlit */
             
-            #MainMenu, footer, header {
-                visibility: hidden;
-            }
+        #     #MainMenu, footer, header {
+        #         visibility: hidden;
+        #     }
                 
             .block-container {
                 padding-top:1.5rem !important;    
@@ -67,7 +67,7 @@ def style_base_layout():
 
             h3, h4, p {
                 font-family: 'Outfit', sans-serif;
-                color: black;
+                color: black !important;
             }
 
 
@@ -100,6 +100,15 @@ def style_base_layout():
 
             button:hover{
                 transform :scale(1.05)}
+
+            div[data-testid="stAlert"]:has(
+                div[data-testid="stAlertContentSuccess"]
+            ) {
+                background-color: #DCFCE7 !important;
+                border-left: 0.35rem solid #16A34A !important;
+            }
+
+            
 
             }
         

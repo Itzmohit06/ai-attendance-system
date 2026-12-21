@@ -11,6 +11,7 @@ git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
 supabase
+websockets<15
 bcrypt
 
 segno
