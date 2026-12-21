@@ -11,3 +11,5 @@ venv/
 .streamlit/
 
 dist/
+
+node_modules/
