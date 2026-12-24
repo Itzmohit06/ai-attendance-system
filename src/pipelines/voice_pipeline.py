@@ -21,6 +21,7 @@ def load_voice_embedding(audio_bytes):
     except Exception as e:
         st.error('Voice recog error')
         return None
+    
 
 def identify_speaker(now_embedding, candidates_dict, threshold=0.65):
     if new_embedding is None or not candidates_dict:
