@@ -64,10 +64,14 @@ def style_base_layout():
                 line-height: 0.9 !important;
                 margin-bottom: 0rem !important
             }
+            h3 {
+                font-family: 'Climate Crisis', sans-serif !important;
+                color: #333D7A !important;
+            }
 
-            h3, h4, p {
+            h4, p {
                 font-family: 'Outfit', sans-serif;
-                color: black !important;
+                # color: black !important;
             }
 
 

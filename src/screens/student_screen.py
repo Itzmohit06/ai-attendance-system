@@ -24,6 +24,7 @@ def student_screen():
 
     if "student_data" in st.session_state:
         student_dashboard()
+        return
 
     c1, c2 = st.columns(2, vertical_alignment='center', gap='xxlarge')
     with c1:
@@ -59,7 +60,7 @@ def student_screen():
                         st.session_state.is_logged_in = True
                         st.session_state.user_role = "student"
                         st.session_state.student_data = student
-                        st.toast(f'Welcome Back {student['name']}')
+                        st.toast(f"Welcome Back {student['name']}")
                         time.sleep(1)
                         st.rerun()
                 else:
